@@ -36,8 +36,8 @@ If you're a library maintainer and you'd like your library to work with volo out
 * TweenJS (pulls the wrong version despite tag)
 * EaselJS (pulls the wrong version despite tag)
 
-## needs debugging
-* [PreloadJS](http://www.createjs.com/#!/PreloadJS) (asset loader) (needs github and/or volo fix) 
+## needs tweak
+* [PreloadJS](http://www.createjs.com/#!/PreloadJS) (asset loader) (see https://github.com/volojs/volo/issues/44 for details) 
 
 ## needs package.json & library maintainer needs to tag (or update tag)
 * GLGE
